@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-217
+218
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -39,6 +39,7 @@
 - [maximize consecutive elements in an array after modification/3041 maximize consecutive elements in an array after modification.cpp](https://leetcode.com/problems/maximize consecutive elements in an array after modification/3041 maximize consecutive elements in an array after modification.cpp)
 - [kth largest element in a stream/0703 kth largest element in a stream.cpp](https://leetcode.com/problems/kth largest element in a stream/0703 kth largest element in a stream.cpp)
 - [binary tree right side view/0199 binary tree right side view.cpp](https://leetcode.com/problems/binary tree right side view/0199 binary tree right side view.cpp)
+- [apply discount every n orders/1357 apply discount every n orders.cpp](https://leetcode.com/problems/apply discount every n orders/1357 apply discount every n orders.cpp)
 - [check if array is sorted and rotated/1752 check if array is sorted and rotated.cpp](https://leetcode.com/problems/check if array is sorted and rotated/1752 check if array is sorted and rotated.cpp)
 - [rotate function/0396 rotate function.cpp](https://leetcode.com/problems/rotate function/0396 rotate function.cpp)
 - [minimum cost of buying candies with discount/2144 minimum cost of buying candies with discount.cpp](https://leetcode.com/problems/minimum cost of buying candies with discount/2144 minimum cost of buying candies with discount.cpp)
