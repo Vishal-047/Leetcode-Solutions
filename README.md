@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-219
+220
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -53,6 +53,7 @@
 - [maximum score from grid operations/3225 maximum score from grid operations.cpp](https://leetcode.com/problems/maximum score from grid operations/3225 maximum score from grid operations.cpp)
 - [create grid with exactly one path/3963 create grid with exactly one path.cpp](https://leetcode.com/problems/create grid with exactly one path/3963 create grid with exactly one path.cpp)
 - [backspace string compare/0844 backspace string compare.cpp](https://leetcode.com/problems/backspace string compare/0844 backspace string compare.cpp)
+- [ugly number iii/1201 ugly number iii.cpp](https://leetcode.com/problems/ugly number iii/1201 ugly number iii.cpp)
 - [valid parentheses/0020 valid parentheses.cpp](https://leetcode.com/problems/valid parentheses/0020 valid parentheses.cpp)
 - [sum of left leaves/0404 sum of left leaves.cpp](https://leetcode.com/problems/sum of left leaves/0404 sum of left leaves.cpp)
 - [count the number of special characters i/3120 count the number of special characters i.cpp](https://leetcode.com/problems/count the number of special characters i/3120 count the number of special characters i.cpp)
