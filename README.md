@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-220
+221
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -114,6 +114,7 @@
 - [shortest path with at most k consecutive identical characters/3970 shortest path with at most k consecutive identical characters.cpp](https://leetcode.com/problems/shortest path with at most k consecutive identical characters/3970 shortest path with at most k consecutive identical characters.cpp)
 - [minimum sum of squared difference/2333 minimum sum of squared difference.cpp](https://leetcode.com/problems/minimum sum of squared difference/2333 minimum sum of squared difference.cpp)
 - [maximize sum of squares of digits/3723 maximize sum of squares of digits.cpp](https://leetcode.com/problems/maximize sum of squares of digits/3723 maximize sum of squares of digits.cpp)
+- [smallest string with swaps/1202 smallest string with swaps.cpp](https://leetcode.com/problems/smallest string with swaps/1202 smallest string with swaps.cpp)
 - [last stone weight/1046 last stone weight.cpp](https://leetcode.com/problems/last stone weight/1046 last stone weight.cpp)
 - [minimum moves to equal array elements ii/0462 minimum moves to equal array elements ii.cpp](https://leetcode.com/problems/minimum moves to equal array elements ii/0462 minimum moves to equal array elements ii.cpp)
 - [count islands with total value divisible by k/3619 count islands with total value divisible by k.cpp](https://leetcode.com/problems/count islands with total value divisible by k/3619 count islands with total value divisible by k.cpp)
