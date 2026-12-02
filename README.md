@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-218
+219
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -128,6 +128,7 @@
 - [subtree of another tree/0572 subtree of another tree.cpp](https://leetcode.com/problems/subtree of another tree/0572 subtree of another tree.cpp)
 - [baseball game/0682 baseball game.py](https://leetcode.com/problems/baseball game/0682 baseball game.py)
 - [implement stack using queues/0225 implement stack using queues.cpp](https://leetcode.com/problems/implement stack using queues/0225 implement stack using queues.cpp)
+- [count servers that communicate/1267 count servers that communicate.cpp](https://leetcode.com/problems/count servers that communicate/1267 count servers that communicate.cpp)
 - [longest valid parentheses/0032 longest valid parentheses.cpp](https://leetcode.com/problems/longest valid parentheses/0032 longest valid parentheses.cpp)
 - [closest equal element queries/3488 closest equal element queries.cpp](https://leetcode.com/problems/closest equal element queries/3488 closest equal element queries.cpp)
 - [count non decreasing subarrays after k operations/3420 count non decreasing subarrays after k operations.cpp](https://leetcode.com/problems/count non decreasing subarrays after k operations/3420 count non decreasing subarrays after k operations.cpp)
