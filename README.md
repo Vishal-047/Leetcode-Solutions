@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-222
+223
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -185,6 +185,7 @@
 - [rotating the box/1861 rotating the box.cpp](https://leetcode.com/problems/rotating the box/1861 rotating the box.cpp)
 - [maximum sum of distinct subarrays with length k/2461 maximum sum of distinct subarrays with length k.cpp](https://leetcode.com/problems/maximum sum of distinct subarrays with length k/2461 maximum sum of distinct subarrays with length k.cpp)
 - [decode string/0394 decode string.cpp](https://leetcode.com/problems/decode string/0394 decode string.cpp)
+- [first matching character from both ends/3884 first matching character from both ends.cpp](https://leetcode.com/problems/first matching character from both ends/3884 first matching character from both ends.cpp)
 - [check if array is good/2784 check if array is good.cpp](https://leetcode.com/problems/check if array is good/2784 check if array is good.cpp)
 - [jump game vii/1871 jump game vii.cpp](https://leetcode.com/problems/jump game vii/1871 jump game vii.cpp)
 - [find minimum in rotated sorted array ii/0154 find minimum in rotated sorted array ii.cpp](https://leetcode.com/problems/find minimum in rotated sorted array ii/0154 find minimum in rotated sorted array ii.cpp)
