@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-223
+224
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -156,6 +156,7 @@
 - [min stack/0155 min stack.cpp](https://leetcode.com/problems/min stack/0155 min stack.cpp)
 - [evaluate reverse polish notation/0150 evaluate reverse polish notation.cpp](https://leetcode.com/problems/evaluate reverse polish notation/0150 evaluate reverse polish notation.cpp)
 - [find peak element/0162 find peak element.cpp](https://leetcode.com/problems/find peak element/0162 find peak element.cpp)
+- [resulting string after adjacent removals/3561 resulting string after adjacent removals.cpp](https://leetcode.com/problems/resulting string after adjacent removals/3561 resulting string after adjacent removals.cpp)
 - [count commas in range/3870 count commas in range.cpp](https://leetcode.com/problems/count commas in range/3870 count commas in range.cpp)
 - [reorganize string/0767 reorganize string.cpp](https://leetcode.com/problems/reorganize string/0767 reorganize string.cpp)
 - [number of closed islands/1254 number of closed islands.cpp](https://leetcode.com/problems/number of closed islands/1254 number of closed islands.cpp)
