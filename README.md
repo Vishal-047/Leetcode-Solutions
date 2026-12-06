@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-224
+225
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -92,6 +92,7 @@
 - [merge sorted array/0088 merge sorted array.cpp](https://leetcode.com/problems/merge sorted array/0088 merge sorted array.cpp)
 - [validate binary search tree/0098 validate binary search tree.cpp](https://leetcode.com/problems/validate binary search tree/0098 validate binary search tree.cpp)
 - [number of sub arrays with odd sum/1524 number of sub arrays with odd sum.cpp](https://leetcode.com/problems/number of sub arrays with odd sum/1524 number of sub arrays with odd sum.cpp)
+- [valid arrangement of pairs/2097 valid arrangement of pairs.cpp](https://leetcode.com/problems/valid arrangement of pairs/2097 valid arrangement of pairs.cpp)
 - [number of ways to assign edge weights i/3558 number of ways to assign edge weights i.cpp](https://leetcode.com/problems/number of ways to assign edge weights i/3558 number of ways to assign edge weights i.cpp)
 - [valid anagram/0242 valid anagram.cpp](https://leetcode.com/problems/valid anagram/0242 valid anagram.cpp)
 - [maximum k to sort a permutation/3644 maximum k to sort a permutation.cpp](https://leetcode.com/problems/maximum k to sort a permutation/3644 maximum k to sort a permutation.cpp)
