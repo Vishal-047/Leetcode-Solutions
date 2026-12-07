@@ -8,7 +8,7 @@
 
 ## 📊 Progress
 <!-- PROBLEM_COUNT_START -->
-225
+226
 <!-- PROBLEM_COUNT_END -->
 
 ## 📂 Solved Problems
@@ -123,6 +123,7 @@
 - [top k frequent elements/0347 top k frequent elements.cpp](https://leetcode.com/problems/top k frequent elements/0347 top k frequent elements.cpp)
 - [angle between hands of a clock/1344 angle between hands of a clock.cpp](https://leetcode.com/problems/angle between hands of a clock/1344 angle between hands of a clock.cpp)
 - [maximum ice cream bars/1833 maximum ice cream bars.cpp](https://leetcode.com/problems/maximum ice cream bars/1833 maximum ice cream bars.cpp)
+- [minimum number of food buckets to feed the hamsters/2086 minimum number of food buckets to feed the hamsters.cpp](https://leetcode.com/problems/minimum number of food buckets to feed the hamsters/2086 minimum number of food buckets to feed the hamsters.cpp)
 - [furthest point from origin/2833 furthest point from origin.cpp](https://leetcode.com/problems/furthest point from origin/2833 furthest point from origin.cpp)
 - [subarrays distinct element sum of squares ii/2916 subarrays distinct element sum of squares ii.java](https://leetcode.com/problems/subarrays distinct element sum of squares ii/2916 subarrays distinct element sum of squares ii.java)
 - [minimum operations to make a uni value grid/2033 minimum operations to make a uni value grid.cpp](https://leetcode.com/problems/minimum operations to make a uni value grid/2033 minimum operations to make a uni value grid.cpp)
